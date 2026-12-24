@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="mazGrad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+    <linearGradient id="mazBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0a1224" />
+      <stop offset="100%" stop-color="#03050a" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#mazBg)" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#mazGrad)" stroke-opacity="0.45" stroke-width="2" />
+  <circle cx="32" cy="32" r="20" stroke="url(#mazGrad)" stroke-width="2.2" stroke-opacity="0.35" stroke-dasharray="6 4" />
+  <path d="M18 42V22L27.5 34L32 28L36.5 34L46 22V42" stroke="url(#mazGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M32 14V24M32 24L28.5 20.5M32 24L35.5 20.5" stroke="#7dd3fc" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

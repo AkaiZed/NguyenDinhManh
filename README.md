@@ -17,9 +17,10 @@ Source code of my personal website, available in Vietnamese and English.
 
 ### Contents
 
-- **Home page:** introduction, skills, experience and projects, education, and a three-month OJT in Japan
-- **Story page:** a more detailed personal introduction
-- **Language switch:** VI / EN button in the navigation bar
+- **MazOS:** the site is a small desktop. Introduction, skills, projects, journey, story and contact each open in a window
+- **MazDownloader:** a window listing my apps, linked to [mazdownloader.vercel.app](https://mazdownloader.vercel.app)
+- **Terminal:** type `help` to list commands
+- **Language switch:** VI / EN button in the taskbar
 - **Responsive layout:** works on desktop and mobile
 
 ### Run locally
@@ -35,10 +36,11 @@ Then open <http://localhost:8000>.
 ### Structure
 
 ```text
-index.html         Home page
-about.html         Personal story page
-css/readme.css     Styles
-js/readme.js       Language switch, menu and interactions
+index.html         The desktop and all windows
+about.html         Redirect to the story window
+css/os.css         Styles
+js/i18n.js         Vietnamese and English text
+js/os.js           Windows, terminal, language and wallpaper
 picture/           Images
 old/               Previous version of the site
 ```
@@ -55,9 +57,10 @@ Mã nguồn trang giới thiệu cá nhân, có tiếng Việt và tiếng Anh.
 
 ### Nội dung
 
-- **Trang chính:** giới thiệu, kỹ năng, kinh nghiệm và dự án, hành trình học tập, kỳ OJT ba tháng tại Nhật Bản
-- **Câu chuyện:** trang giới thiệu cá nhân chi tiết hơn
-- **Chuyển ngôn ngữ:** nút VI / EN trên thanh điều hướng
+- **MazOS:** trang web là một màn hình máy tính nhỏ. Giới thiệu, kỹ năng, dự án, hành trình, câu chuyện và liên hệ mở trong từng cửa sổ
+- **MazDownloader:** cửa sổ liệt kê các ứng dụng mình làm, dẫn tới [mazdownloader.vercel.app](https://mazdownloader.vercel.app)
+- **Terminal:** gõ `help` để xem các lệnh
+- **Chuyển ngôn ngữ:** nút VI / EN trên thanh tác vụ
 - **Giao diện thích ứng:** hiển thị trên máy tính và điện thoại
 
 ### Chạy trên máy
@@ -73,10 +76,11 @@ Sau đó mở <http://localhost:8000>.
 ### Cấu trúc
 
 ```text
-index.html         Trang chính
-about.html         Trang câu chuyện cá nhân
-css/readme.css     Giao diện
-js/readme.js       Chuyển ngôn ngữ, menu và tương tác
+index.html         Màn hình và toàn bộ cửa sổ
+about.html         Chuyển hướng tới cửa sổ Câu chuyện
+css/os.css         Giao diện
+js/i18n.js         Nội dung tiếng Việt và tiếng Anh
+js/os.js           Cửa sổ, terminal, ngôn ngữ và hình nền
 picture/           Hình ảnh
 old/               Phiên bản cũ của trang
 ```
