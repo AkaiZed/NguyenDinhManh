@@ -66,6 +66,11 @@ const translations = {
     "projects.pr3Title": "Bilingual Specs & Web Project Practice",
     "projects.pr3Text":
       "Thực hành phân tích yêu cầu, thiết kế luồng chức năng, xây dựng giao diện web và phối hợp kiểm thử theo quy trình phát triển phần mềm.",
+    "projects.pr4Type": "Web / Tải phần mềm",
+    "projects.pr4Title": "MazDownloader — Trang tải phần mềm",
+    "projects.pr4Text":
+      "Trang tải phần mềm do mình phát triển, dẫn tới bản phát hành trên GitHub. Hiện có thể tải MazGeter cho Windows; các ứng dụng khác đang ở dạng xem trước.",
+    "projects.openDownloads": "Mở trang tải",
     "projects.source": "Mã nguồn",
     "projects.live": "Xem trực tiếp",
     "projects.storyLink": "Đọc thêm hành trình",
@@ -176,6 +181,11 @@ const translations = {
     "projects.pr3Title": "Bilingual Specs & Web Project Practice",
     "projects.pr3Text":
       "Practicing requirement analysis, functional flow design, frontend implementation, and test coordination across software development cycles.",
+    "projects.pr4Type": "Web / Downloads",
+    "projects.pr4Title": "MazDownloader — Software Downloads",
+    "projects.pr4Text":
+      "A download site for the software I build, linked to releases on GitHub. MazGeter for Windows is available now; the other apps are shown as previews.",
+    "projects.openDownloads": "Open Downloads",
     "projects.source": "Source",
     "projects.live": "Live Demo",
     "projects.storyLink": "Read My Story",
